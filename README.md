@@ -1,0 +1,1 @@
+# Avalia-o-Pr-tica-Automa-o-de-Testes-Front-End-Cypress-Cucumber-Gherkin-
