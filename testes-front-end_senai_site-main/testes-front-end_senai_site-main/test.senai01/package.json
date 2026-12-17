@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "relatorio": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^16.6.0",
+    "cypress-mochawesome-reporter": "^5.0.0",
+    "esbuild": "^0.28.2"
+  }
+}
